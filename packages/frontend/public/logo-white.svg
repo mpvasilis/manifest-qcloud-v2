@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80" fill="none" role="img" aria-label="qcloud.host">
+  <defs>
+    <linearGradient id="qch-grad" x1="22" y1="20" x2="97" y2="84" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#A855F7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Mark: open "Q" ring with a network triangle inside, plus Q tail. -->
+  <g transform="translate(3,3) scale(0.617)">
+    <path d="M 66,71 A 28,28 0 1,1 76.4,57.6"
+          stroke="#FFFFFF"
+          stroke-width="5.5"
+          stroke-linecap="round"
+          fill="none"/>
+    <line x1="78" y1="60" x2="97" y2="83"
+          stroke="#FFFFFF"
+          stroke-width="5.5"
+          stroke-linecap="round"/>
+    <line x1="50" y1="34" x2="38" y2="55"
+          stroke="#FFFFFF"
+          stroke-width="1.5"
+          opacity="0.4"/>
+    <line x1="38" y1="55" x2="62" y2="55"
+          stroke="#FFFFFF"
+          stroke-width="1.5"
+          opacity="0.4"/>
+    <line x1="62" y1="55" x2="50" y2="34"
+          stroke="#FFFFFF"
+          stroke-width="1.5"
+          opacity="0.4"/>
+    <circle cx="50" cy="34" r="4" fill="#FFFFFF"/>
+    <circle cx="38" cy="55" r="4" fill="#FFFFFF"/>
+    <circle cx="62" cy="55" r="4" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Wordmark -->
+  <text x="80" y="49"
+        font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif"
+        font-size="30"
+        font-weight="900"
+        letter-spacing="-0.03em"
+        fill="#FFFFFF">QCLOUD</text>
+  <text font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif"
+        font-size="30"
+        font-weight="900"
+        letter-spacing="-0.03em"
+        fill="url(#qch-grad)">
+    <tspan dx="1">.HOST</tspan>
+  </text>
+</svg>
